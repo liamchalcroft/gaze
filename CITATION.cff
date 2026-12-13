@@ -14,7 +14,7 @@ url: "https://liamchalcroft.github.io/gaze/"
 license: MIT
 version: 0.2.0
 preferred-citation:
-  type: article
+  type: conference-paper
   title: "GAZE: Grounded Agentic Zero-shot Evaluation with Viewer-Level Tools and Literature Retrieval on Rare Brain MRI"
   authors:
     - family-names: Alim
@@ -23,11 +23,32 @@ preferred-citation:
       given-names: Mogtaba
     - family-names: Chalcroft
       given-names: Liam
-  year: 2026
-  journal: "arXiv preprint arXiv:2605.00876"
-  url: "https://arxiv.org/abs/2605.00876"
-  notes: "Accepted as a full paper at AIiH 2026."
+  collection-title: "Artificial Intelligence in Healthcare: Third International Conference, AIiH 2026, London, UK, August 26-28, 2026, Proceedings, Part III"
+  collection-type: proceedings
+  conference:
+    name: "Third International Conference on Artificial Intelligence in Healthcare (AIiH 2026)"
+    city: London
+    country: GB
+    date-start: "2026-08-26"
+    date-end: "2026-08-28"
+  publisher:
+    name: "Springer Nature Switzerland"
+    city: Cham
+  volume: 16877
+  start: 46
+  end: 59
+  year: 2027
+  date-published: "2026-08-12"
+  doi: "10.1007/978-3-032-35393-1_4"
+  url: "https://doi.org/10.1007/978-3-032-35393-1_4"
+  notes: "Lecture Notes in Computer Science, vol. 16877. Presented as an oral at AIiH 2026. Published online on 2026-08-12; the proceedings volume carries the year 2027."
   identifiers:
+    - type: doi
+      value: "10.1007/978-3-032-35393-1_4"
+      description: "Springer chapter DOI"
     - type: other
       value: "arXiv:2605.00876"
       description: "arXiv preprint identifier"
+    - type: url
+      value: "https://arxiv.org/abs/2605.00876"
+      description: "arXiv abstract page"
