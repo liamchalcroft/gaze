@@ -197,19 +197,32 @@ GAZE follows [Semantic Versioning](https://semver.org). While the project is pre
 
 ## Citation
 
-If you use GAZE in your research, please cite:
+GAZE was presented as an oral at the Third International Conference on
+Artificial Intelligence in Healthcare (AIiH 2026). If you use GAZE in your
+research, please cite the conference paper:
 
 ```bibtex
-@article{alim2026gaze,
-  title   = {{GAZE}: Grounded Agentic Zero-shot Evaluation with Viewer-Level Tools and Literature Retrieval on Rare Brain {MRI}},
-  author  = {Alim, Duaa and Alim, Mogtaba and Chalcroft, Liam},
-  journal = {arXiv preprint arXiv:2605.00876},
-  year    = {2026},
-  note    = {Accepted at AIiH 2026},
+@inproceedings{alim2026gaze,
+  title         = {{GAZE}: Grounded Agentic Zero-shot Evaluation with Viewer-Level Tools and Literature Retrieval on Rare Brain {MRI}},
+  author        = {Alim, Duaa and Alim, Mogtaba and Chalcroft, Liam},
+  booktitle     = {Artificial Intelligence in Healthcare: Third International Conference, {AIiH} 2026, London, {UK}, August 26--28, 2026, Proceedings, Part {III}},
+  series        = {Lecture Notes in Computer Science},
+  volume        = {16877},
+  pages         = {46--59},
+  publisher     = {Springer Nature Switzerland},
+  address       = {Cham},
+  year          = {2027},
+  doi           = {10.1007/978-3-032-35393-1_4},
+  eprint        = {2605.00876},
+  archivePrefix = {arXiv},
+  primaryClass  = {cs.LG}
 }
 ```
 
-The preprint is available at [arXiv:2605.00876](https://arxiv.org/abs/2605.00876).
+The paper is available from [Springer](https://doi.org/10.1007/978-3-032-35393-1_4)
+and as a preprint at [arXiv:2605.00876](https://arxiv.org/abs/2605.00876). The
+chapter was published online in August 2026; the proceedings volume carries the
+year 2027.
 
 ## License
 
